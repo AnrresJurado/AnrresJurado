@@ -80,6 +80,6 @@ I am a Software Development Technologist candidate at Universidad UTE (Quito, Ec
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnrresJurado&show_icons=true&theme=default&hide_border=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnrresJurado&layout=compact&theme=default&hide_border=false" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnrresJurado&show_icons=true&theme=radical&hide_border=false" height="155" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnrresJurado&layout=compact&theme=radical&hide_border=false" height="155" alt="Top Languages" />
 </p>
